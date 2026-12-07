@@ -4,5 +4,10 @@ app = FastAPI(title="PennilessTrack")
 
 
 @app.get("/health")
-def health() -> dict[str, str]:
+def health():
     return {"status": "ok"}
+
+
+@app.get("/version")
+def version():
+    return {"version": "0.1"}
