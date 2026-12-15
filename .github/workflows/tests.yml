@@ -17,4 +17,5 @@ jobs:
       - name: Instalar dependencias
         run: python -m pip install fastapi httpx pytest
       - name: Ejecutar tests
+        working-directory: ./walking-skeleton
         run: python -m pytest -v
